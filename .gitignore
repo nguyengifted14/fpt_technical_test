@@ -1,0 +1,19 @@
+# Keep supplied materials and generated results local.
+*.csv
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.parquet
+*.xlsx
+*.dta
+01_Problem/
+02_Submission/
+data/
+output/
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
